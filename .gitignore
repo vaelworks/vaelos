@@ -1,0 +1,15 @@
+# Build & cache artifacts
+/.blood-cache/
+/target/
+/dist/
+/build/
+*.iso
+*.img
+*.qcow2
+
+# Local scratch & editor files
+.DS_Store
+*.swp
+*.swo
+.env
+.env.local
